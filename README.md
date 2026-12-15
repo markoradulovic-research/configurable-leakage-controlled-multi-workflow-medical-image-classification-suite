@@ -1,6 +1,7 @@
 # configurable-leakage-controlled-multi-workflow-medical-image-classification-suite
 
 This large, highly configurable Google Colab notebook implements three leakage-controlled workflows for medical image classification: FROZEN CNN, CNN+ML and FINETUNE. 
+The code was published as part of the Special Issue on Deep Learning. https://lnkd.in/dJ8WmyfC
 Over 230 settings and switches allow detailed customization, even for users without coding experience. 
 In addition to deep features, the notebook can extract radiomic features using PyRadiomics. 
 It supports 14 network architectures and 19 pretrained weight sets, covering both 2D and 3D models. 
